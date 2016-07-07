@@ -1,1 +1,1 @@
-![](images/MARS-text-logo-red.png)
+<img src="https://github.com/nickcounts/MDRT/wiki/images/MARS-text-logo-red.png" height="48">
