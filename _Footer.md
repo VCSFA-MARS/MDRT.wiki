@@ -1,1 +1,1 @@
-<img src="https://github.com/nickcounts/MDRT/wiki/images/MARS-text-logo-red.png" height="48">
+<img src="https://github.com/nickcounts/MDRT/wiki/images/MARS-logo-old.png" height="72">
