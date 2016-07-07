@@ -1,0 +1,1 @@
+![](images/MARS-text-logo-red.png)
