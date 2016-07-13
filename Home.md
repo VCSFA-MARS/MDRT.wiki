@@ -2,6 +2,8 @@
 
 Check here to find the latest development notes, directions, and goals!
 
+Visit the MARS Data Review Tool [project homepage](http://nickcounts.github.io/MDRT/) for the latest release and more information.
+
 ### Getting Started
 
 Follow the [Setup Guide](Setup-Guide.md) to get up and running
