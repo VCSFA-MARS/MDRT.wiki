@@ -6,4 +6,4 @@ Visit the MARS Data Review Tool [project homepage](http://nickcounts.github.io/M
 
 ### Getting Started
 
-Follow the [Setup Guide](Setup-Guide.md) to get up and running
+Follow the [Setup Guide](https://github.com/nickcounts/MDRT/wiki/Setup-Guide) to get up and running
