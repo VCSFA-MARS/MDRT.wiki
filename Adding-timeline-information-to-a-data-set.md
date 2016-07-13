@@ -38,11 +38,10 @@ For easy timeline generation, MDRT provides eventEditor.
 This can be launched by clicking the "Edit Timeline Events" button on the "review" window. Alternatively it may be launched from the command window by running `eventEditor`
 
 The following GUI will open:
-
+[[images/eventEditor Gui 06-12-2016.png]]
 
 To change the contents of an existing event, you must have the event selected in the list and also have "Allow Editing" active.
 
 Clicking the "Allow Editing" button toggles editing mode. When the button appears to be depressed, editing is allowed. The tool launches with editing disabled by default.
 
 **NOTE:** The current release allows both adding and removing events regardless of the "Allow Editing" button state.
-
