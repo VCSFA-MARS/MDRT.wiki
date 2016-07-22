@@ -5,7 +5,7 @@ Launch the MARS Data Review Tool with the following steps:
 3. Type "review" in the command window and press enter
 
 The following window will launch:
-[[images/MDRT-review-GUI-v0.4.3.png]
+[[images/MDRT-review-GUI-v0.4.3.png]]
 
 
 MDRT looks for "review.cfg" in its root directory. This is a basic configuration file that keeps track of important directories, including the working directories for any data the user is reviewing. The tool will generate a blank configuration file in the root directory if it is missing.
