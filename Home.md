@@ -1,4 +1,4 @@
-# Welcome to the MDRT wiki!
+# Welcome to the MARS DRT wiki!
 
 Check here to find the latest development notes, directions, and goals!
 
