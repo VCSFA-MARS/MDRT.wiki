@@ -41,9 +41,15 @@ This is a special button intended to make importing new retrieval data easier. T
 
 # Plotting Tasks
 
+[[images/MDRT-review-GUI-Plotting-Tools-Detail-v0.4.3.png]]
+
 These controls are intended for quick browsing of the selected data.
 
 * Update FD List attempts to re-index the data stored in the "Data Folder" specified above. Any data it finds will be added to the drop-down menu for selection.
+
+* The FD Selection drop-down menu tries to put component numbers at the beginning of FD names, i.e. "2902 LO2 PT-2902 Press Sensor  Mon"
+  * You can get to your data a little faster by selecting the drop-down and then typing the number of your sensor. This works for many of the FDs, but breaks down in certain systems (ECS, WDS especially).
+  * NOTE: This system will be superseded by the [[FD Search system|Data-Comparison-Tool#selecting-an-fd-to-add-to-the-plot]] employed by the [[Data Comparison Tool]]
 
 * Quick Plot launches a simple graph window with the FD selected in the dropdown. This tool is intended to be a quick-and-dirty plotter for looking at a single FD and it is not recommended for generating plots for presentations. 
 
@@ -55,6 +61,8 @@ These controls are intended for quick browsing of the selected data.
   * These buttons will be discontinued in future releases.
 
 # Testing Features
+
+[[images/MDRT-review-GUI-Testing-Features-Detail-v0.4.3.png]]
 
 This control panel includes tools for processing retrieval files, editing timeline/milestone data, and generating plots for data review.
 
