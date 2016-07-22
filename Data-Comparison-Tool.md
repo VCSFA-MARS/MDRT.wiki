@@ -45,4 +45,15 @@ Input a title for your plot, and click "Generate Plot"
 
 ## Exploring the Comparison Plot
 
+Comparison Plots have the same options as normal data review plots. Plot exploration tools are covered in another section, but the following is a brief list of features:
+* Toolbar buttons to toggle timeline visibility, text size, and to refresh timeline events to fix display issues.
+* Zoom buttons with right-click context menus. These let you zoom freely, in only one axis, or return to the original view.
+* Data Cursor button allows you to place a marker on a data point that notes the value and time (to the millisecond).
+* Data brushing and many other features are available for additional analysis at the command line.
+* The Edit Plot tool (looks like an arrow) allows selecting any plot element and editing it. With this tool you can change line colors and styles, edit text on the plot, delete unwanted items, specify axis limits, and much more.
+
 ## Saving the Comparison Plot
+
+At this time, the preferred method of saving plots is by clicking the Save icon in the toolbar. 
+
+Using File -> Save/Save As is available, but not fully supported. Plots generated this way are inconsistent with style, aspect ratio, resolution, font sizes, etc.
