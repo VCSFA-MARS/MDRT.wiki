@@ -7,3 +7,9 @@ Visit the MARS Data Review Tool [project homepage](http://nickcounts.github.io/M
 ### Getting Started
 
 Follow the [Setup Guide](https://github.com/nickcounts/MDRT/wiki/Setup-Guide) to get up and running
+
+### Feature Guides:
+
+* MARS DRT - Main interface
+* Data Comparison Tool
+* Event editor
