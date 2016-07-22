@@ -15,7 +15,31 @@ From the MDRT main interface, click the _Data Comparison Tool_ button (it is lig
 
 This will launch the Data Comparison Tool, and you will see the following interface:
 
+[[images/MDRT-comparison-plotter-beta-v0.4.3.png]]
 
+### Choosing Operations to Compare
+
+MDRT Data Comparison Tool loads an index of available data sets and automatically populates the "Data Set for Top Plot" and "Data Set for Bottom Plot" drop-down menus. If the operation you want to compare is not in the list it is either unavailable, or its indexing has not been finalized. See the [[MDRT Data Archive Manager|Data-Archive-Manager]] tool for more on this topic.
+
+When a data set is assigned to one of the plots, the list of Data Sets above the _Search FDs_ and _Matching FDs_ tools is updated automatically.
+
+### Selecting an FD to Add to the Plot!
+
+FD Selection takes place on the left-hand side of the tool. First pick the data you want to browse by using the _Select a data set_ dropdown.
+
+The list of _Matching FDs_ will update with the contents of that data set. Note that any search terms in the Search FDs_ box will be applied. When first selecting a plot, the search box is empty and all FDs are displayed.
+
+Finding the data you want has never been easier! Simply type any part of the FD you are looking for, in any order, and without concern for capitalization. The tool will filter as you type get you the data you are looking for.
+
+[![Searching for FDs and adding them to plots](http://img.youtube.com/vi/eKLOI7ZqYRw/0.jpg)](http://www.youtube.com/watch?v=eKLOI7ZqYRw)
+
+Simply double-click the FD you want, and it will be added to the appropriate plot. If you want to remove an FD from a plot, double click in the plot's FD list to remove.
+
+### Plotting Your Comparison
+
+After you have chosen your FDs, select any two Timeline Milestones from the dropdown menus below the plot FD lists. By default, T-0 is selected for data sets containing a T-O. These controls allow you to align any events in the data set for comparison.
+
+Input a title for your plot, and click "Generate Plot"
 
 ## Exploring the Comparison Plot
 
