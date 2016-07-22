@@ -33,6 +33,8 @@ Finding the data you want has never been easier! Simply type any part of the FD 
 
 [![Searching for FDs and adding them to plots](http://img.youtube.com/vi/eKLOI7ZqYRw/0.jpg)](http://www.youtube.com/watch?v=eKLOI7ZqYRw)
 
+_Click the image for a video demonstration_
+
 Simply double-click the FD you want, and it will be added to the appropriate plot. If you want to remove an FD from a plot, double click in the plot's FD list to remove.
 
 ### Plotting Your Comparison
