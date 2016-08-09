@@ -7,6 +7,7 @@ dataIndexForSearch() Creates an index of all available data that is ready to be 
 metaDataIndexer() Searches through existing metadata files, creates missing desired fields, and appends values to the fields timeSpan and fdList from Fluid Control Systems (FCS) data.  This function requires the filepath to the dataToSearch file created by dataIndexForSearching().
 
 
+
 Search functions available:
 
 searchTimeStamp() Provides a means of searching through dataToSearch file by timestamp input of a single day or a span of time and output metadata matches.  This function requires the filepath to the dataToSearch file created by dataIndexForSearching().
@@ -17,3 +18,6 @@ searchfdListByCommodity() Provides a means of searching through a given fd list 
 
 searchMetaDataFlag() Provide a means of AND searching through dataToSearch file by metadata flag inputs.  This functions calls the output of either searchTimeStamp() or searchOperationName().
 
+
+
+Breakdown of function interations:
