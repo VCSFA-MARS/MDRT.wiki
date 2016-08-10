@@ -1,4 +1,6 @@
-Indexing functions available:
+# MDRT Data Indexing and Searching Tools
+
+## Indexing functions available:
 
 dataIndexer() Provides a means of indexing through a folder for a specific expression in the name of each file by running a recursive search.
 
@@ -8,7 +10,7 @@ metaDataIndexer() Searches through existing metadata files, creates missing desi
 
 
 
-Search functions available:
+## Search functions available:
 
 searchTimeStamp() Provides a means of searching through dataToSearch file by timestamp input of a single day or a span of time and output metadata matches.  This function requires the filepath to the dataToSearch file created by dataIndexForSearching().
 
@@ -20,4 +22,4 @@ searchMetaDataFlag() Provide a means of AND searching through dataToSearch file 
 
 
 
-Breakdown of function interations:
+Breakdown of function interactions:
