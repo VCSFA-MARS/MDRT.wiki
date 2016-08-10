@@ -21,6 +21,4 @@
 **searchMetaDataFlag()** Provide a means of AND searching through dataToSearch file by metadata flag inputs.  This functions calls the output of either **searchTimeStamp()** or **searchOperationName()**.
 
 
-
-Breakdown of function interactions:
 ![Breakdown of function interactions](https://cloud.githubusercontent.com/assets/20357197/17554839/debab620-5eda-11e6-9aab-f274ff2c50b2.JPG)
