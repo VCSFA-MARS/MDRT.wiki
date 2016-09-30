@@ -14,6 +14,8 @@ Importing a .delim file into MDRT results in a collection of data files that can
 
 # The Interface
 
+[[images/MDRT-data-import-GUI-v0.4.4.png]]
+
 The Data Import Tool has two main areas
 
 ## Raw Data File Selection
