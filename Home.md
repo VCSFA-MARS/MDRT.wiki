@@ -14,4 +14,4 @@ Follow the [[Quick Start Guide|Quick-Start]] to get up and running.
 * [[Data Comparison Tool|Data-Comparison-Tool]]
 * [[Timeline Editor|Timeline-Editor]]
 * [[Plot Setup Tool|Plot-Setup-Tool]]
-* [[Importing new retrieval data|MDRT-Delim-Import-Guide]] *NEW FEATURE!*
+* [[Import Data Tool|MDRT-Delim-Import-Guide]] *NEW FEATURE!*
