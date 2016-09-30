@@ -7,7 +7,7 @@ Launch the MARS Data Review Tool with the following steps:
 3. Type "review" in the command window and press enter
 
 The following window will launch:
-[[images/MDRT-review-GUI-v0.4.3.png]]
+[[images/MDRT-review-GUI-v0.4.4.png]]
 
 
 MDRT looks for "review.cfg" in its root directory. This is a basic configuration file that keeps track of important directories, including the working directories for any data the user is reviewing. The tool will generate a blank configuration file in the root directory if it is missing.
@@ -64,13 +64,14 @@ These controls are intended for quick browsing of the selected data.
 
 # Testing Features
 
-[[images/MDRT-review-GUI-Testing-Features-Detail-v0.4.3.png]]
+[[images/MDRT-review-GUI-Testing-Features-Detail-v0.4.4.png]]
 
 This control panel includes tools for processing retrieval files, editing timeline/milestone data, and generating plots for data review.
 
 * *Edit Timeline Events* is covered in the [[Timeline Editor]] page of this wiki.
 
-* *Pre-process Delim Files* and *Process Retrieval Files* is covered in the [[Importing Retrieval Data]] of this wiki.
+* *Import FCS Data* Launches the new data import tool, covered in the [[MDRT Delim Import Guide]] of this wiki.
+    * This replaces and improves upon the previous *Pre-process Delim Files* and *Process Retrieval Files* controls
 
 * Plot Setup
   * Launches the [[MDRT Plotting Tool]].
