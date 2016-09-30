@@ -11,7 +11,7 @@ Follow the [[Quick Start Guide|Quick-Start]] to get up and running.
 # Feature Guides:
 
 * [[MARS DRT]] - The main interface
-* [[Data Comparison Tool|Data-Comparison-Tool]] *NEW FEATURE!*
+* [[Data Comparison Tool|Data-Comparison-Tool]]
 * [[Timeline Editor|Timeline-Editor]]
 * [[Plot Setup Tool|Plot-Setup-Tool]]
-* [[Importing new retrieval data|MDRT-Delim-Import-Guide]]
+* [[Importing new retrieval data|MDRT-Delim-Import-Guide]] *NEW FEATURE!*
