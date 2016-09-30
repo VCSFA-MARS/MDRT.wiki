@@ -2,7 +2,9 @@
 
 Importing FCS Data into MDRT has never been easier. Check out this quick demo video:
 
+[![Importing FCS Data into MDRT](http://img.youtube.com/vi/-EcMgKi8MZQ/0.jpg)](https://youtu.be/-EcMgKi8MZQ?list=PLF7uzpac-fga__TCzNxoB8WpkljZyABaV)
 
+_Click the image for a video demonstration_
 
 # Background
 
