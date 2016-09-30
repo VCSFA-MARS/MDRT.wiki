@@ -70,7 +70,8 @@ This control panel includes tools for processing retrieval files, editing timeli
 
 * *Edit Timeline Events* is covered in the [[Timeline Editor]] page of this wiki.
 
-* *Import FCS Data* Launches the new data import tool, covered in the [[MDRT Delim Import Guide]] of this wiki.
+* *Import FCS Data* Launches the new data import tool
+    * New in v 0.4.4, there is a complete breakdown of this functionality on the [[MDRT Delim Import Guide]] page of this wiki.
     * This replaces and improves upon the previous *Pre-process Delim Files* and *Process Retrieval Files* controls
 
 * Plot Setup
