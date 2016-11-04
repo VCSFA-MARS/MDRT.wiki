@@ -39,7 +39,7 @@ When MDRT has been configured for the data you are reviewing, press the Save Con
 
 ## New Data
 
-This is a special button intended to make importing new retrieval data easier. This is covered in more detail in [[Importing Retrieval Data]]
+This is a special button intended to make importing new retrieval data easier. This is covered in more detail in [[Importing Retrieval Data|MDRT Delim Import Guide]]
 
 # Plotting Tasks
 
