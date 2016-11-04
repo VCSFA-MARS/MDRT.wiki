@@ -75,7 +75,7 @@ This control panel includes tools for processing retrieval files, editing timeli
     * This replaces and improves upon the previous *Pre-process Delim Files* and *Process Retrieval Files* controls
 
 * Plot Setup
-  * Launches the [[MDRT Plotting Tool]].
+  * Launches the [[MDRT Plotting Tool|Plot Setup Tool]].
   * Plots from the active data set (stored in the Config file from above)
     * Since v0.4.2, the current data set is displayed in the Plot Configuration Tool Window Title for clarity.
   * Can plot up to 3 separate subplots with linked time-axes.
