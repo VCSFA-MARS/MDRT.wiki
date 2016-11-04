@@ -2,6 +2,8 @@
 
 This interface allows the configuration and generation of plots from imported MDRT data. Graph configurations can be saved for later use on other data sets. This tool allows up to three subplots on one graph, stacked vertically.
 
+The title of the Plot Configuration window shows what data set is currently selected. Any data streams plotted will come from that data set.
+
 [[images/MDRT-plot-configuration-GUI-v0.4.4.png]]
 
 # GUI Controls
