@@ -17,7 +17,12 @@ Class Names should be human readable, give an indication of their function, and 
 
 MDRT uses a variant of Hungarian notation for clarity when dealing with file names. 
 
+    rootDir_path = uigetdir();
     backupFileName_str = 'backup.ext';
-    backupFullFile     = fullfile(pathString, backupFileName_str);
+    backupFullFile     = fullfile(rootDir_path, backupFileName_str);
     backupFileFID      = open(backupFullFile)
+
+## True/False - boolean
+
+    bSaveFile = true;
 
