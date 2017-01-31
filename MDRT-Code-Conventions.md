@@ -1,6 +1,10 @@
-# Data Naming Conventions:
+# Conventions for MDRT Developers and Administrators
 
-## FD Names
+[Conventions for FDs](#data-naming-conventions)
+
+[Conventions for Variables in code](#variable-naming-conventions)
+
+# Data Naming Conventions:
 
 ## FD Names for Modified Data
 
@@ -53,4 +57,8 @@ MDRT uses a variant of Hungarian notation for clarity when dealing with file nam
 
 ## True/False - boolean
 
-    bSaveFile = true;
+For typical single booleans, MDRT style prefers the `is` or `has` prefix for semantic readability. In the case of boolean vectors, the prefix `bv` is preferred for clarity. 
+
+    bvFilterIndex   = [true, true, false, true];
+    isValidName     = true;
+    hasErrorMessage = false;
