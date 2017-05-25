@@ -17,6 +17,8 @@ It is a good idea to set valid working directories in the review tool GUI as soo
 
 # Data Review Project Configuration Controls
 
+MDRT users will frequently need to change some configuration settings in order to point the review tool at their desired data set. 
+
 ## Choosing the working folders:
 
 MDRT Asks for 4 different folders:
@@ -31,6 +33,8 @@ MDRT Asks for 4 different folders:
 4. Graph Configuration Folder
   * This is where Plot Setup looks for saved graph configurations. When a plot has been setup that will be useful in the future, its configuration can be saved so the plot can be generated again with a different data set. 
   *This location rarely changes.
+
+### Other Important Paths to configure
 
 5. Data Repository Path - this is a setting that is not currently exposed in the review tool GUI, and points to the root directory of the data repository path. This is where the data index is stored, and allows more complicated tools like the Data Comparison Tool to operate. 
 
@@ -68,6 +72,8 @@ These controls are intended for quick browsing of the selected data.
 
 This control panel includes tools for processing retrieval files, editing timeline/milestone data, and generating plots for data review.
 
+* *? - Help Button* launches a browser that links to the MDRT wiki (you're on it now!)
+
 * *Edit Timeline Events* is covered in the [[Timeline Editor]] page of this wiki.
 
 * *Import FCS Data* Launches the new [[Data Import Wizard|MDRT Delim Import Guide]]
@@ -83,5 +89,5 @@ This control panel includes tools for processing retrieval files, editing timeli
   * This is the main tool used for generating plots for slides and reports.
 
 * Data Comparison Tool
-  * New in v0.4.3, there is a complete feature breakdown and tutorial on the [[Data Comparison Tool]] wiki page.
   * This tool allows users to generate plots from two different data sets and align them in time by selecting T-0 or any other timeline event/milestone.
+  * Introduced in v0.4.3, there is a complete feature breakdown and tutorial on the [[Data Comparison Tool]] wiki page.
