@@ -54,9 +54,6 @@ MDRT Asks for 4 different folders:
 
 When MDRT has been configured for the data you are reviewing, press the Save Config button.
 
-## New Data
-
-This is a special button intended to make importing new retrieval data easier. This is covered in more detail in [[Importing Retrieval Data|MDRT Delim Import Guide]]
 
 # Plotting Tasks
 
