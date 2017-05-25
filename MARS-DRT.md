@@ -63,7 +63,8 @@ These controls are intended for quick browsing of the selected data.
 
 # Testing Features
 
-!()[images/MDRT-review-GUI-Testing-Features-Detail-v0.4.5.png]
+![](images/MDRT-review-GUI-Testing-Features-Detail-v0.4.5.png)
+
 
 This control panel includes tools for processing retrieval files, editing timeline/milestone data, and generating plots for data review.
 
