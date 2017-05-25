@@ -7,8 +7,7 @@ Launch the MARS Data Review Tool with the following steps:
 3. Type "review" in the command window and press enter
 
 The following window will launch:
-[[images/MDRT-review-GUI-v0.4.4.png]]
-
+![Screenshot of review tool version 0.4.5](images/MDRT-review-GUI-v0.4.5.png)
 
 MDRT looks for "review.cfg" in its root directory. This is a basic configuration file that keeps track of important directories, including the working directories for any data the user is reviewing. The tool will generate a blank configuration file in the root directory if it is missing.
 
@@ -43,7 +42,7 @@ This is a special button intended to make importing new retrieval data easier. T
 
 # Plotting Tasks
 
-[[images/MDRT-review-GUI-Plotting-Tools-Detail-v0.4.3.png]]
+![](images/MDRT-review-GUI-Plotting-Tools-Detail-v0.4.5.png)
 
 These controls are intended for quick browsing of the selected data.
 
@@ -64,7 +63,7 @@ These controls are intended for quick browsing of the selected data.
 
 # Testing Features
 
-[[images/MDRT-review-GUI-Testing-Features-Detail-v0.4.4.png]]
+!()[images/MDRT-review-GUI-Testing-Features-Detail-v0.4.5.png]
 
 This control panel includes tools for processing retrieval files, editing timeline/milestone data, and generating plots for data review.
 

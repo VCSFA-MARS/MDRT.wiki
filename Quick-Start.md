@@ -61,7 +61,7 @@ There are many more features available, and there are right-click context menu o
 
 MARS DRT plots can be saved as .pdf files by clicking the Save icon in the toolbar. 
 
-You may also save as an image file (.jpg, .png, etc.) using File -> Save As. This is not fully supported (v0.4.3) and the user should understand that font sizes, resolution, aspect ratio, and even page orientation may not behave consistently.
+You may also export your plot as an image file (.jpg, .png, etc.) using Advanced -> Export Figure. Proper image scaling is not fully supported (v0.4.5) and the user should understand that font sizes, resolution, aspect ratio, and even page orientation may not behave consistently. Resizing the plot window will affect the exported image size.
 
 # Summary:
 
