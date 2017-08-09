@@ -5,7 +5,7 @@ _Location_: MDRT\ApplicationModules\PlottingEngine\plotTools\setTimeAxesLimits.m
 
 Set Time Axes is the primary code, allowing the user to define the time range of the data set prior to the execution of the plot. This tool is accessed from within the Plot Setup tool and is added as a separate tab within the window. 
 
-
+![](images/Axes_Setup_Tab.png)
 
 Within this tool, the user can specify the starting and stopping points of the desired plot, thus setting the x-axis limits. The start and stop times can be characterized by four options [5]:
 
