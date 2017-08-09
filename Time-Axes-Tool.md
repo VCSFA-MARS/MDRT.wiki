@@ -23,17 +23,19 @@ The tool takes advantage of MATLAB’s ability to define the x-axis at any point
 **Notes**
 1: Due to the nature of the timeline events and launch operations, there are some repeat commands. Milestones such as “FGSE FLS Low Flow Fill Command” occur twice at different points leading up to T-0. To make matters more confusing, the timeline.mat file does not extract the timeline events chronologically and thus the order in the drop-down menu is not entirely chronological. When selecting the proper repeat command, the first instance in the drop-down menu is the one that occurs earlier. 
 
+![](images/Axes_Setup_Tab_DropDown.png)
+
 2: The user MUST hit “Apply” to save the start and stop information. Merely selecting new starting and stopping points and switching tabs does not update the graph structure and does not carry over into the plot. Pressing “Apply” does not currently result in any visible changes to the screen. Thus, if you’re not sure the “Apply” went through, nothing should break if you press it once more just in case. 
 
 3: Plotting typically takes some time (usually a maximum of 12 seconds) to fully plot the data set and then apply the x-axis limits. This is exacerbated by the _reviewRescaleAllTimelineEvents_ which then updates and hides any milestone events that are now pushed off screen. 
 
 4: Every time you want to select a milestone you must actually click on the drop-down menu entry. For example, if you switch from none to milestone, the drop-down menu becomes active and the first entry is displayed. If you would like to select the first entry, you must still reselect it within the menu. In the case below, a manual stop time was originally in place and then switched to a milestone type. You’d have to physically select “Initiate GN2 Conditioning” even though it’s the first item that shows up. 
 
-
+![](images/Axes_Setup_Tab_2.png)
 
 5: The four options follow a map for compatible start and stop times. This means that the code is programmed to not allow an Offset-Offset option, among others. Such combinations are deemed impractical or theoretically impossible. The map follows the following structure.
 
-
+![](images/Logical_Map.png)
 
 6: You cannot load or clear a configuration file within the Axes Setup tab. All loading and clearing must be conducted from within the “Variable Selection” tab or what was originally the Plot Setup screen for simplicity. This is due to the nature of the _setTimeAxesLimits_ code and how it is executed within _makeGraphGUI_. If you happened to load a .gcf file from within the Axes Setup tab, it would populate the Variable Selection Tab but fail to populate the Axes Setup tab. If you happened to clear a configuration from within the Axes, it would clear the Variable Selection tab not the Axes Setup tab. 
 
@@ -52,25 +54,23 @@ _Location_: MDRT\ApplicationModules\PlottingEngine\plotTools\updateTimeAxesLimit
 
 Update Time Axes is a post-plotting tool that allows you to update the x-axis limits once you’re within the plot. It has a similar GUI layout to the Set Time Axes tool but now exists within its own window, called from the Toolbar Functions in the plotting window.
 
-
+![](images/Axes_Update_Window.png)
 
 The tool has the same four options for the starting and stopping points and follows the same enable/disable logic as in Set Time Axes. Each time option also follows the same patterns as described above. However, this tool has two parent cases: execution within a Quick Plot and execution from a Plot Setup Plot.
 
 ## Plot Setup
 If the tool is called from within a plot created through Plot Setup, then the tool will populate with the existing x-axis limits [9]. For instance, let’s say you had the FLS Low Flow as your starting event and FLS Fill/Drain Line as your stopping event and plot under that configuration. When you open Update Time Axes from within the window, those milestones are already displayed and active as the current selection within the window. 
 
-
+![](images/Axes_Update_Window_2.png)
 
 Furthermore, since the graph structure is still present within Plot Setup plots, the Update Time Axes tool has both the option to apply the new limits to the axes or to save the updated graph structure. “Apply to Axes” will only update the x-axis on screen without changing the graph structure. “Save Graph Structure” will open a directory window to save the graph structure as either a new file or to overwrite the existing graph structure file. 
-
-
 
 ## Quick Plot
 Within Quick Plot, the tool is initiated in the same manner, and still holds the ability to set the time axes to a new configuration. However, since Quick Plot does not process or save graph structures, as it merely plots one FD across its entirety, there is no current way of saving the axis configuration. 
 
 As a result, the “Save Graph Structure” is grayed out and disabled when the tall is called from the Quick Plot window. The user can then only temporally update the x-axis of the current figure from which the tool was called. 
 
-
+![](images/Axes_Update_Window_3.png)
 
 Another thing to note is due to the lack of graph structures, there currently is no implementation to save the current configuration. This means that if you were to set the x-axis to a certain Milestone-Offset, etc. combination and closed out of the Update Time Axes tool, the information would not repopulate upon reopening. 
 
