@@ -7,11 +7,11 @@ To better understand the utility of the tool, the report generation idea must be
 
 So how is the graph structure concatenated? You can combine MATLAB structures of the same field, where each column or row refers to a different individual structure. In the example below, the fields remain the same across each configuration, but there are 6 different plots compiled into just one variable called graph. Calling the indexed _graph(1), … graph(n)_  would plot that respective graph structure. 
 
-
+![](images/Graph_Structure.png)
 
 Part of the MDRT code is already compatible with this goliath of structures. _plotGraphFromGUI_ reads the length of the graph structure and assigns this number to the variable graphNumber. The plotting code is then lumped into a for-loop that runs for each instance up to graphNumber. If a structure had 3 plots saved to it, graphNumber would be 3 and the plotting code would run 3 times. Within _plotGraphFromGUI _then, the code will always pull data from the indexed graph. Thus, if the time structure is desired, the code would call graph(i).time instead of just graph.time.
 
-
+![](images/Example_Code.png)
 
 To continue this compatibility, the _updateTimeAxesLimits_ is also compatible with these concatenated graph structures. As mentioned the case of Quick Plot does not need to worry about graph structures. However, if the Update Time Axes is called from a Plot Setup plot or anything derived from a graph structure, it is also passed the graphNumber along with the structure inside the appdata. 
 
@@ -22,21 +22,21 @@ _setTimeAxesLimits_ does not need to worry about this, as it only pertains to th
 # Graph Bundle GUI
 Considering the graph structure functionalities, the Make Graph Bundle tool then visually allows for the creation of the multilevel graph structures. Previously, this operation could only be done within the command window and programmatically. 
 
-
+![](images/Graph_Bundle_GUI.png)
 
 The various features and callbacks of the GUI are described in detail below. 
 
 **Browse**
 Within the tool, a user selects the folder holding their desired graph configuration .gcf files by pressing “Browse.” Only folders will show up within the new modal dialog box, and not any files themselves. Once the folder is selected, the listbox underneath “Available Configurations” populates with all available .gcf files. 
 
-
+![](images/Dialog_Box.png)
 
 More folders can be selected after the initial one. Thus, one file from the first folder may be added to the Selected Configurations, and another file from another chosen folder can also be added. 
 
 **Add/Delete**
 From there, the user can select the desired configurations and “Add” them to the listbox on the right under “Selected Configurations.” This listbox then represents all the currently selected .gcf files to be combined. If a file needs to be deleted from the Selected menu, the “Delete” button removes it from the listbox and the stored variables. 
 
-
+![](images/Graph_Bundle_GUI_Filled.png)
 
 The stored variables include the file names (which also serve as what appears within the listboxes) and the file paths. Later, under “Save Structure” these files are loaded from their paths and then combined. 
 
@@ -58,6 +58,6 @@ The first case is that user has created a new structure in the same session, and
 
 The second case is the user loads the Make Graph Bundle GUI and immediately goes to “Plot Graphs” knowing that there is a concatenated structure already stored on his or her computer. In that case, the pushbutton callback opens a modal dialog window from where the user can select the configuration to print. The chosen .gcf file doesn’t need to be a multilevel graph structure but could be regular single level one too, seeing as the command is merely calling the _plotGraphFromGUI_ function. 
 
-
+![](images/Plot_Graphs.png)
 
 Also note, currently the Make Graph Bundle tool has no home. The GUI takes no inputs and has been called by typing _makeGraphBundle _from the command window. This can be changed with future updates, with another pushbutton added to the Plot Setup window, or the Review tool. On the other hand, this could even be incorporated into a separate tool for report generation entirely. 
