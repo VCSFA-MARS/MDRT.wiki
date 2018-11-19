@@ -4,7 +4,7 @@ This interface allows the configuration and generation of plots from imported MD
 
 The title of the Plot Configuration window shows what data set is currently selected. Any data streams plotted will come from that data set.
 
-[[images/MDRT-plot-configuration-GUI-v0.4.4.png]]
+[![Importing FCS Data into MDRT](http://img.youtube.com/vi/VD9cgWDvE9I/0.jpg)](https://youtu.be/VD9cgWDvE9I?list=PLF7uzpac-fga__TCzNxoB8WpkljZyABaV)
 
 # GUI Controls
 
