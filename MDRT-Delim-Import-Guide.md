@@ -65,3 +65,19 @@ You may skip any problematic files. Once the parsing and saving operation is com
 # You're Done!
 
 That's it - nothing else to do. Your data set is now available to be loaded and plotted.
+
+# Advanced Options
+
+There are two advanced controls on the Data Import Tool.
+
+## Auto-skip parsing errors
+
+This option is enabled by default, providing the simplest, most robust way to import data into MDRT. Unchecking this box will enable the behavior described above, wherein any FD that doesn't import correctly will trigger a prompt asking if you want to halt the import process and display a section of the problematic data.
+
+## .delims are from different TAMs
+
+This option allows a user to create a data set that combines retrievals from different TAM files. This is useful if the operation you want to review spanned a TAM spool, or if you wanted to track a pressure decay over the course of a week.
+
+Selecting this checkbox means that the import tool will merge the data from an FD found in each of the .delim files selected for importing.
+
+> NOTE: if you run the same retrieval twice with this option selected, you may inadvertently create double data points on MDRT. If your retrieval fails for some reason, we strongly advise clearing the contents of the `delim` folder in the import folder.
