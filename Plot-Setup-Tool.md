@@ -13,6 +13,8 @@ The contents of this text box will be displayed as a graph title for the entire 
 
 Future versions will allow tags that automatically import metadata. **Example:** [operation-name] produces A230 Stage Test.
 
+NOTE: This feature has been implemented in the develop branch since commit 41d3887d68fc1b40205cb64242719623059a83b7. Read [[Auto-Text-for-Graph-Titles]] for details.
+
 ## Subplot 1, 2, and 3 Title
 
 These text boxes are for the titles for the subplots. Descriptive names with units are recommended. 
