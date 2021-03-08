@@ -49,3 +49,8 @@ grep --version
 
 MDRT uses a perl script to do a line/word count of .delim files. This is significantly faster than inbuilt MATLAB commands as of r2014b. On *nix systems, MDRT makes use of `wc`. Windows machines don't ship with the `wc` utility, and require PERL. Most Windows machines should have PERL available.
 
+# JSON Lab 2.0
+
+MDRT uses the external JSON library "JSONlab" developed by Kota Yamaguchi. Per the GPL3 license, the all the original code, author information, and license files are located in the external/json folder.
+
+Link to the [GitHub repository](https://github.com/fangq/jsonlab) and release [JSONLab 2.0 (codename: Magnus Prime)](https://github.com/fangq/jsonlab/releases/tag/v2.0)
