@@ -47,7 +47,46 @@ end
 
 In this case, `testCase.verifyEqual` is one of the checks supported by the unit test framework. 
 
-### TestCase scenarios supported by Matlab's Unit Test Framework
+
+## Run an MDRT Unit Test
+
+Instantiate an instance of your test case class.
+
+>  `>> myTest = FileNameTests;`
+
+Run the test by calling the run method on your test class instance. 
+
+> `results = run(myTest)` or `results = myTest.run`
+
+The unit test framework will execute the test cases you defined and print a summary to the Matlab command window.
+
+``` Matlab 
+Running FileNameTests
+.
+Done FileNameTests
+__________
+
+
+results = 
+
+  TestResult with properties:
+
+          Name: 'FileNameTests/testDataFileNameGenerator'
+        Passed: 1
+        Failed: 0
+    Incomplete: 0
+      Duration: 0.2747
+
+Totals:
+   1 Passed, 0 Failed, 0 Incomplete.
+   0.27465 seconds testing time.
+```
+
+
+
+
+
+# TestCase scenarios supported by Matlab's Unit Test Framework
 
 ```
 Methods for class matlab.unittest.TestCase:
