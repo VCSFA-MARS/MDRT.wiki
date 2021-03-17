@@ -36,7 +36,7 @@ From a data review workstation, open Matlab.
 
 Once Matlab loads, you may either type "review" in the command window and press enter, or  you can right click "review.m" in Matlab's file browser and select "run".
 
-MARS DRT will launch, and the "review" tool will appear.
+MARS DRT will launch, and the ["review" tool](MARS-DRT) will appear.
 
 ## Step 2: Viewing Data
 
